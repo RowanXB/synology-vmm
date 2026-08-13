@@ -1,0 +1,4 @@
+interface:
+  display_name: "Synology VMM"
+  short_description: "自动化群晖 Virtual Machine Manager 状态查询、API 调用与方法清单检索。"
+  default_prompt: "通过已配置的 SSH 别名登录群晖，只读查询 VMM 状态并列出可用的自动化 API。"
